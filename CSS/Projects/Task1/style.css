@@ -1,0 +1,115 @@
+@font-face {
+  font-family: poppins;
+  src: url(./asserts/Poppins-Medium.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+    font-family: poppins;
+}
+
+
+
+.header {
+  background-color: rgb(39, 39, 92);
+
+  text-align: center;
+  color: white;
+  padding: 50px;
+}
+
+h1 {
+  padding: 0px;
+  margin: 5px;
+}
+
+#work {
+  font-style: italic;
+}
+
+#about {
+  background-color: whitesmoke;
+  width: 75%;
+  margin: 30px auto;
+  padding: 30px;
+  text-align: center;
+}
+
+#education {
+  width: 75%;
+  background-color: aqua;
+  margin: 20px auto;
+  text-align: center;
+  padding: 30px;
+}
+
+.subEducation {
+  background-color: white;
+  width: 75%;
+  margin: 10px auto;
+  padding: 10px 0px;
+  border-radius: 5px;
+  
+}
+
+#skills {
+  text-align: center;
+  width: 75%;
+  margin: 30px auto;
+  padding: 20px 0px;
+  background-color: antiquewhite;
+  font-weight: 600;
+}
+
+.subSkills {
+  background-color: white;
+  width: 75%;
+  margin: 10px auto;
+  padding: 10px 0px;
+  border-radius: 5px;
+}
+
+#projects{
+  background-color: rgb(183, 110, 252);
+  width: 75%;
+  margin: 30px auto;
+  padding: 20px 0px;
+  text-align: center;
+}
+.subProject{
+  font-style: italic;
+  background-color: white;
+  width: 75%;
+  margin: 10px auto;
+  padding: 10px 0px;
+  border-radius: 5px;
+}
+
+#contact{
+  background: linear-gradient( to right, rgb(94, 146, 244), red
+  );
+  width: 75%;
+  margin: 30px auto;
+  padding: 20px 0px;
+  text-align: center;
+}
+.subContact{
+ 
+  background-color: white;
+  width: 75%;
+  margin: 10px auto;
+  padding: 10px 0px;
+  border-radius: 5px;
+}
+
+#footer{
+  text-align: center;
+  width: 100%;
+  background-color: rgb(73, 73, 143);
+  color: white;
+  padding: 30px;
+  
+
+}

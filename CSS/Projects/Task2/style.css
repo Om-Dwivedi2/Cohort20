@@ -1,0 +1,53 @@
+@font-face {
+  font-family: porche;
+  src: url(./asserts/911porschav3.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+#main {
+  width: 100%;
+  height: 100%;
+    text-align: center;
+  color: white;
+  background-image: url(./asserts/car.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+#text {
+
+  
+  font-size: 60px;
+  padding: 30px;
+  color: black;
+  font-family: porche;
+}
+
+button {
+
+  padding: 10px 15px;
+
+  text-transform: uppercase;
+  border: 1px solid #000;
+  border-radius: 5px;
+  border-bottom: 3px solid;
+  border-right: 3px solid;
+}
+
+button:hover{
+  
+  background: rgb(214, 214, 214);
+  
+  
+}
