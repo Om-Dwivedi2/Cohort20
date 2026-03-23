@@ -1,36 +1,50 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-#dada{
-    width: 100%;
-    height: 1000px;
-    background-color: rgb(79, 76, 76);
+html, body{
+      width: 100%;
+  height: 100%;
+  background-color: black;
 }
 
-#papa1{
-    width: 300px;
-    top: 30px;
-    left: 30px;
-    position: fixed;
-    
-    height: 300px;
-    background-color: rgb(220, 255, 24);
+#papa {
 
-}
-#papa2{
-    width: 300px;
-    
-    height: 800px;
-    background-color: rgb(255, 24, 24);
-    
+  display: flex;
+  flex-wrap: nowrap;
+  
+  
 }
 
-#beta{
-    width: 100px;
-    position: absolute;
-    height: 100px;
-    background-color: rgb(17, 152, 255);
+#beta1 {
+  width: 200px;
+  height: 200px;
+  background-color: aqua;
+}
+#beta2 {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(232, 62, 28);
+   flex-shrink: 0;
+}
+
+#beta3 {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(70, 28, 254);
+  flex-shrink: 0;
+}
+#beta4 {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(18, 228, 32);
+   flex-shrink: 0;
+}
+#beta5 {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(228, 228, 18);
+   flex-shrink: 0;
 }
